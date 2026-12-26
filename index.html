@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Highway Rush 3D</title>
+<style>
+body{margin:0;overflow:hidden;background:#000;color:#fff;font:italic 900 24px "Arial Black",sans-serif;touch-action:none}
+#hud{position:fixed;inset:16px 20px auto;display:flex;justify-content:space-between;text-shadow:0 0 12px #0cf}
+#msg{position:fixed;top:30%;width:100%;text-align:center;text-shadow:0 0 16px #f28}
+#panel{position:fixed;left:16px;top:16px;bottom:16px;width:min(360px,85vw);overflow:auto;touch-action:pan-y;box-sizing:border-box;background:#0d0b2ade;border:2px solid #0cf;border-radius:14px;padding:16px;font-size:14px}
+@media(max-width:700px){#panel{top:45vh;right:16px;width:auto}}
+button{font:inherit;margin:3px;padding:8px 10px;background:#241d55;color:#fff;border:2px solid #4b42a0;border-radius:8px;cursor:pointer}
+button.on{border-color:#0cf}button:disabled{opacity:.4;cursor:default}
+#siren{position:fixed;inset:0;pointer-events:none}
+[hidden]{display:none!important}
+</style>
+<script type="importmap">{"imports":{
+"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+"three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="hud"><span id="score"></span><span id="police"></span><span id="speed"></span></div>
+<div id="msg"></div>
+<div id="siren"></div>
+<div id="panel"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
