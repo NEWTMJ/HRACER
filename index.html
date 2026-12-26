@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Highway Rush 3D</title>
+<style>
+body{margin:0;overflow:hidden;background:#000;color:#fff;font:italic 900 24px "Arial Black",sans-serif;touch-action:none}
+#hud{position:fixed;inset:16px 20px auto;display:flex;justify-content:space-between;text-shadow:0 0 12px #0cf}
+#msg{position:fixed;top:30%;width:100%;text-align:center;text-shadow:0 0 16px #f28}
+</style>
+<script type="importmap">{"imports":{
+"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+"three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="hud"><span id="score"></span><span id="lives"></span><span id="speed"></span></div>
+<div id="msg"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
